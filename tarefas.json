@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "titulo": "Academia",
+    "descricao": "Preciso Emagrecer",
+    "data": "2026-05-07",
+    "horario": "00:30",
+    "categoria": "Pessoal",
+    "prioridade": "Alta",
+    "concluida": true
+  },
+  {
+    "id": 2,
+    "titulo": "Estudo para AV 04",
+    "descricao": "Vale 50 pontos",
+    "data": "1980-05-04",
+    "horario": "05:14",
+    "categoria": "Estudo",
+    "prioridade": "Alta",
+    "concluida": false
+  },
+  {
+    "id": 3,
+    "titulo": "Trabalho",
+    "descricao": "Tem que ir todos os dias",
+    "data": "1111-01-01",
+    "horario": "17:15",
+    "categoria": "Trabalho",
+    "prioridade": "Alta",
+    "concluida": false
+  }
+]

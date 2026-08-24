@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+form div, div {
+  margin-bottom: 10px;
+}
+
+.card-tarefa {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 3px;
+  background-color: #ffffff;
+}
+
+.prioridade-alta {
+  border-left: 5px solid #d9534f;
+  background-color: #fff5f5;
+}
+
+.prioridade-média {
+  border-left: 5px solid #f0ad4e;
+  background-color: #fffdf5;
+}
+
+.prioridade-baixa {
+  border-left: 5px solid #5cb85c;
+  background-color: #f5fff5;
+}
+
+.tarefa-concluida {
+  opacity: 0.6;
+  background-color: #e2e2e2;
+  text-decoration: line-through;
+  border-left-color: #888;
+}
+
+.card-tarefa h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.card-tarefa p {
+  margin: 5px 0;
+}
+
+.card-tarefa button {
+  margin-right: 8px;
+  margin-top: 10px;
+}
